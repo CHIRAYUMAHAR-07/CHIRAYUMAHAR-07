@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Chirayu Mahar</h1>
+<h1 align="center">Hola, THE-GOD HERE</h1>
 <h3 align="center">Data Analytics professional skilled in Python, SQL, and BI tools (Power BI, Tableau), with a track record of building scalable ETL pipelines and 50+ dashboards that strengthened KPI tracking, decision-making, and business growth.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=chirayumahar-07&label=Profile%20views&color=0e75b6&style=flat" alt="chirayumahar-07" /> </p>
