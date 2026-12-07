@@ -3,9 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=chirayumahar-07&label=Profile%20views&color=0e75b6&style=flat" alt="chirayumahar-07" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=chirayumahar-07" alt="chirayumahar-07" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
 - 🔭 I’m currently working on [Advance Data Analytics Projects](https://github.com/CHIRAYUMAHAR-07/Automated_Data_Lakehouse_Pipeline_on_Databricks_-Delta_Lake_-_Spark_SQL_-_Airflow_-_AWS_S3-)
 
@@ -19,7 +16,7 @@
 
 - 💬 Ask me about **Data Analytics, ETL Pipelines, Big Data Architecture, AI/ML Applications, and BI Dashboards**
 
-- 📫 How to reach me **chirayumahar@gmail.com || Linkdin: https://www.linkedin.com/in/chirayu-mahar-thakur-3a371b24b/**
+- 📫 How to reach me **chirayumahar@gmail.com || Linkdin: https://www.linkedin.com/in/chirayumahar/**
 
 - 📄 Know about my experiences [https://drive.google.com/file/d/1AqNk6_GPzZG78mTqnh9J6QNmrWXKC00N/view?usp=sharing](https://drive.google.com/file/d/1AqNk6_GPzZG78mTqnh9J6QNmrWXKC00N/view?usp=sharing)
 
@@ -40,9 +37,3 @@
 
 <h3 align="left">Support:</h3>
 <p><a href="https://www.buymeacoffee.com/The Clever Idiot"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="The Clever Idiot" /></a><a href="https://ko-fi.com/Ko-FI with James"> <img align="left" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="Ko-FI with James" /></a></p><br><br>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=chirayumahar-07&show_icons=true&locale=en&layout=compact" alt="chirayumahar-07" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=chirayumahar-07&show_icons=true&locale=en" alt="chirayumahar-07" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=chirayumahar-07&" alt="chirayumahar-07" /></p>
