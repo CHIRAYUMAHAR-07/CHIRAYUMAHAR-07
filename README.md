@@ -18,8 +18,6 @@
 
 - 📫 How to reach me **chirayumahar@gmail.com || Linkdin: https://www.linkedin.com/in/chirayumahar/**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1AqNk6_GPzZG78mTqnh9J6QNmrWXKC00N/view?usp=sharing](https://drive.google.com/file/d/1AqNk6_GPzZG78mTqnh9J6QNmrWXKC00N/view?usp=sharing)
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/chirayu mahar thakur" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="chirayu mahar thakur" height="30" width="40" /></a>
