@@ -1,5 +1,5 @@
 <h1 align="center">Hola, THE-GOD HERE</h1>
-<h1 align="center">Hi 👋, I’m Chirayu Mahar</h1>
+<!-- <h1 align="center">Hi 👋, I’m Chirayu Mahar</h1> -->
 <h3 align="center">🤖 AI Engineer | 🧠 Agentic AI & RAG | 📊 Data & Analytics</h3>
 
 <p align="center">
