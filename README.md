@@ -1,37 +1,136 @@
 <h1 align="center">Hola, THE-GOD HERE</h1>
-<h3 align="center">Data Analytics professional skilled in Python, SQL, and BI tools (Power BI, Tableau), with a track record of building scalable ETL pipelines and 50+ dashboards that strengthened KPI tracking, decision-making, and business growth.</h3>
+<h1 align="center">Hi 👋, I’m Chirayu Mahar</h1>
+<h3 align="center">🤖 AI Engineer | 🧠 Agentic AI & RAG | 📊 Data & Analytics</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=chirayumahar-07&label=Profile%20views&color=0e75b6&style=flat" alt="chirayumahar-07" /> </p>
-
-
-- 🔭 I’m currently working on [Advance Data Analytics Projects](https://github.com/CHIRAYUMAHAR-07/Automated_Data_Lakehouse_Pipeline_on_Databricks_-Delta_Lake_-_Spark_SQL_-_Airflow_-_AWS_S3-)
-
-- 🌱 I’m currently learning **Generative AI, MLOps, and Cloud-Native Data Engineering (Databricks, Snowflake, Kubernetes)**
-
-- 👯 I’m looking to collaborate on [Advanced AI/ML solutions, Big Data Engineering, and Distributed Systems projects](https://github.com/CHIRAYUMAHAR-07/Enterprise-Grade-ETL-Pipeline-with-Apache-Spark-and-Power-BI-Monitoring)
-
-- 🤝 I’m looking for help with **Scaling Data Mesh Architecture**
-
-- 👨‍💻 All of my projects are available at [https://github.com/CHIRAYUMAHAR-07](https://github.com/CHIRAYUMAHAR-07)
-
-- 💬 Ask me about **Data Analytics, ETL Pipelines, Big Data Architecture, AI/ML Applications, and BI Dashboards**
-
-- 📫 How to reach me **chirayumahar@gmail.com || Linkdin: https://www.linkedin.com/in/chirayumahar/**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/chirayu mahar thakur" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="chirayu mahar thakur" height="30" width="40" /></a>
-<a href="https://kaggle.com/chirayu mahar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="chirayu mahar" height="30" width="40" /></a>
-<a href="https://fb.com/chirayu mahar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="chirayu mahar" height="30" width="40" /></a>
-<a href="https://instagram.com/chirayu mahar thakur" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="chirayu mahar thakur" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/chirayu mahar" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="chirayu mahar" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/chirayu mahar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="chirayu mahar" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/chirayu mahar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="chirayu mahar" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/chirayu mahar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="chirayu mahar" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=I+build+AI+agents;I+turn+raw+data+into+clear+answers;I+love+solving+real+problems" alt="Typing animation" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/chirayumahar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:chirayumahar@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/The Clever Idiot"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="The Clever Idiot" /></a><a href="https://ko-fi.com/Ko-FI with James"> <img align="left" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="Ko-FI with James" /></a></p><br><br>
+<p align="center">
+  <a href="#-about-me">🙋 About</a> • <a href="#-what-i-can-do">🗺️ Skills Map</a> • <a href="#-featured-projects">🚀 Projects</a> • <a href="#%EF%B8%8F-tech-stack">🛠️ Tech Stack</a> • <a href="#-certification">🏅 Certification</a>
+</p>
+
+---
+
+## 🙋 About Me
+
+I’m a Computer Science engineer who likes building things that are useful, not just good in a demo. My work sits where **AI** meets **data**: AI agents, search, data pipelines and dashboards.
+
+- 🎓 B.Tech in Computer Science & Engineering, Graphic Era Hill University, Dehradun
+- 🔭 Building AI agents and RAG systems
+- 🌱 Learning MLOps, Snowflake and Kubernetes
+- 👯 Open to working together on AI, big data and distributed systems projects
+- 💬 Ask me about agents, RAG, ETL pipelines and Power BI
+
+## 🗺️ What I Can Do
+
+```mermaid
+flowchart LR
+    Me((Chirayu)) --> A[🤖 AI Agents]
+    Me --> D[🗄️ Data Engineering]
+    Me --> B[📊 Analytics]
+    A --> A1[LangGraph, CrewAI, RAG]
+    D --> D1[PySpark, Airflow, Databricks]
+    B --> B1[SQL, Power BI, Tableau]
+```
+
+## 🧭 How I Like to Build
+
+- ✅ **Check the output.** AI answers need testing before anyone trusts them.
+- 🛡️ **Keep it safe.** Read-only access, limits and guardrails come early.
+- 🙋 **Keep humans in control.** Important actions should need approval.
+
+## 🚀 Featured Projects
+
+👇 *Click a project to open it.*
+
+<details open>
+<summary><b>🤖 Agentic AI Business Intelligence Platform</b></summary>
+
+Ask a question in plain English and get checked SQL, analysis and charts.
+
+- 7 AI agents built with LangGraph, using the Gemini API and PostgreSQL
+- Safety controls: schema discovery, read-only access, allowed-table list, query limits and timeouts
+- Covers 6+ business areas
+
+```mermaid
+flowchart LR
+    Q[❓ Question] --> AG[🤖 7 Agents] --> S[🛡️ SQL Checks] --> DB[(PostgreSQL)] --> R[📈 Analysis and Charts]
+```
+</details>
+
+<details>
+<summary><b>💰 AI Financial Intelligence & Cash Flow Forecasting</b></summary>
+
+Helps spot cash shortage risks early.
+
+- Processes 50K+ transactions from 100 simulated businesses
+- Sorts transactions into categories automatically
+- 30/60/90-day forecasts and unusual-activity detection with Isolation Forest
+- 8 finance modules connected to Power BI dashboards
+
+```mermaid
+flowchart LR
+    T[💳 Transactions] --> C[🏷️ Categorize] --> DB[(PostgreSQL)]
+    DB --> F[🔮 30/60/90-day Forecast]
+    DB --> A[🚨 Anomaly Detection]
+    F --> P[📊 Power BI]
+    A --> P
+```
+</details>
+
+<details>
+<summary><b>🔍 Argus: Distributed Search Engine</b></summary>
+
+A search engine project built to work across a distributed setup.
+</details>
+
+<details>
+<summary><b>🛡️ Sentinel: Corrective RAG Evaluation Framework</b></summary>
+
+A framework for testing RAG systems that check and correct their own retrieval.
+</details>
+
+<details>
+<summary><b>🍽️ Restaurant Data Analysis</b></summary>
+
+Explored data on 9,551 restaurants (21 columns) using Python, pandas and Seaborn in Google Colab.
+</details>
+
+<details>
+<summary><b>🏗️ Data Engineering Projects</b></summary>
+
+- [Automated Data Lakehouse Pipeline](https://github.com/CHIRAYUMAHAR-07/Automated_Data_Lakehouse_Pipeline_on_Databricks_-Delta_Lake_-_Spark_SQL_-_Airflow_-_AWS_S3-): Databricks, Delta Lake, Spark SQL, Airflow, AWS S3
+- [ETL Pipeline with Monitoring](https://github.com/CHIRAYUMAHAR-07/Enterprise-Grade-ETL-Pipeline-with-Apache-Spark-and-Power-BI-Monitoring): Apache Spark and Power BI
+</details>
+
+## 🛠️ Tech Stack
+
+**💻 Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+
+**🤖 AI & Agents**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square) ![Cohere](https://img.shields.io/badge/Cohere-39594D?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+
+**🗄️ Data & Cloud**
+
+![Spark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+**📊 Analytics & Automation**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=white)
+
+## 🏅 Certification
+
+- 📜 Microsoft Certified: Power BI Data Analyst Associate (PL-300)
+
+---
+
+<p align="center">⭐ <b>Thanks for visiting! If a project helps you, give it a star.</b> ⭐</p>
